@@ -180,8 +180,17 @@ Application for managing and tracking job applications.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=abinaya232&show_icons=true&theme=radical&include_all_commits=true&rank_icon=percentile" alt="GitHub Stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinaya232&layout=compact&theme=radical&langs_count=8" alt="Top Languages" />
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=abinaya232&show_icons=true&theme=radical&rank_icon=percentile"
+    alt="GitHub Stats"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=abinaya232&layout=compact&theme=radical&langs_count=8"
+    alt="Most Used Languages"
+  />
 </p>
 
 
