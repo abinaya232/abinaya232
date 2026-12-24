@@ -55,7 +55,7 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,gcp,vscode,postman&perline=6" />
 </p>
-## 💼 Experience
+### 💼 Experience
 
 ### Backend Developer Intern — QiBr
 *June 2026 – November 2026*
