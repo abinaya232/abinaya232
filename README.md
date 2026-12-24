@@ -24,13 +24,9 @@ Building backend systems, AI-powered applications, and solving problems with cod
 ---
 
 ## 👩‍💻 About Me
+## 👩‍💻 About Me
 
-- 🎓 Pre-Final Year Computer Science Engineering Student
-- 💻 Interested in Backend Development and Software Engineering
-- 🤖 Exploring Generative AI, LLMs, and RAG
-- 🧩 Practicing Data Structures and Algorithms
-- ☁️ Exploring Cloud Technologies and Deployment
-- 🔨 Building practical backend and AI-powered applications
+I am a Pre-Final Year Computer Science and Engineering student passionate about building scalable software solutions and exploring emerging technologies. My primary interests lie in **Backend Development, Software Engineering, and Generative AI**, with hands-on experience in developing RESTful APIs, database-driven applications, and AI-powered systems. I actively strengthen my problem-solving skills through Data Structures and Algorithms while exploring **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and Cloud Technologies**. I enjoy turning ideas into practical applications and continuously expanding my technical knowledge through projects and hands-on learning.
 
 ---
 
