@@ -136,33 +136,7 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 
 
 
-name: Update Space Shooter Game
 
-on:
-  schedule:
-    - cron: '0 0 * * *'
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  update-game:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v6
-        with:
-          fetch-depth: 2
-
-      - name: Generate Space Shooter
-        uses: czl9707/gh-space-shooter@v2
-        with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          username: abinaya232
-          output-path: 'game.gif'
-          strategy: 'random'
 
 
 <p align="center">
