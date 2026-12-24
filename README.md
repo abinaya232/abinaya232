@@ -55,8 +55,20 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,gcp,vscode,postman&perline=6" />
 </p>
+## 💼 Experience
 
-The skill-icon service supports specifying icons directly in the README and controlling the number per line. :contentReference[oaicite:1]{index=1}
+### Backend Developer Intern — QiBr
+*June 2026 – November 2026*
+
+- **Backend Architecture & API Development:** Developed modular backend services using **Python and FastAPI**, building RESTful APIs for application workflows and frontend integration.
+- **Database Design & Management:** Implemented database models and persistence layers using **PostgreSQL and SQLAlchemy**, managing data relationships and schema migrations with **Alembic**.
+- **Authentication & Security:** Implemented **JWT-based authentication** covering user registration, login, access-token validation, and refresh-token workflows.
+- **LLM Integration:** Integrated **OpenAI GPT-4o-mini** into backend services to support intelligent conversational workflows and context-aware responses.
+- **RAG Pipeline Development:** Built document ingestion and retrieval workflows using **ChromaDB**, enabling similarity-based retrieval and context-grounded AI responses.
+- **Streaming API Development:** Implemented streaming AI chat responses to deliver generated content incrementally and support responsive frontend interactions.
+
+**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, JWT, REST APIs, OpenAI API, ChromaDB, RAG, Git
+
 
 ---
 
