@@ -164,6 +164,14 @@ Application for managing and tracking job applications.
 - Cloud Deployment
 - Scalable Backend Architecture
 
+## 🧩 LeetCode Statistics
+
+<p align="center">
+  <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME/">
+    <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Baloo_2&ext=activity" alt="LeetCode Stats" />
+  </a>
+</p>
+
 
 
 📊 GitHub Statistics
