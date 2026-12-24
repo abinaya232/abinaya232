@@ -74,50 +74,20 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 ---
 
 
+## 📂 Projects
 
-## 🚀 Featured Projects
+- 🔹 **VDesign AI – AI-Powered Interior Design Platform** (*Python, FastAPI, PostgreSQL, LangChain, ChromaDB*) — [GitHub](YOUR_VDESIGN_REPO_LINK)
 
-### 1. VDesign AI — AI-Powered Interior Design Platform
+  Developed RESTful backend APIs for an AI-powered interior design application. Integrated an LLM-powered RAG pipeline using LangChain and ChromaDB for context-aware information retrieval and response generation. Implemented JWT authentication, conversational session management, and persistent chat history using PostgreSQL and SQLAlchemy.
 
-Developed an AI-powered conversational interior design application that transforms user requirements into structured design solutions.
+- 🤖 **Multi-Agent Academic Project Mentor** (*Python, FastAPI, React, LLMs, RAG, PostgreSQL*) — [GitHub](YOUR_MENTOR_REPO_LINK)
 
-**Key Contributions:**
-- Developed RESTful backend APIs using FastAPI.
-- Integrated LLM-powered conversational AI using OpenAI.
-- Implemented RAG pipelines using LangChain and ChromaDB.
-- Built JWT authentication, session management, and persistent chat history.
-- Integrated PostgreSQL with SQLAlchemy for database operations.
+  Designed a multi-agent AI system to assist students throughout the academic project lifecycle, from intelligent idea generation to research gap analysis and documentation. Integrated LLMs and RAG for research-based assistance and developed structured project planning workflows based on domain, team size, budget, and project duration.
 
-**Tech Stack:** Python, FastAPI, PostgreSQL, SQLAlchemy, JWT, LangChain, ChromaDB, OpenAI API.
+- 🛣️ **Pothole Hunter – AI-Driven Smart Road Condition Monitoring** (*React Native, React, Node.js, MySQL, GPS*) — [GitHub](YOUR_POTHOLE_REPO_LINK)
 
----
+  Developed 15+ reusable React Native components for a mobile-based road condition monitoring application. Implemented GPS-based location tracking and clustering for pothole reporting, along with offline data synchronization to maintain report availability during network interruptions. Collaborated with a six-member development team using Git-based version control.
 
-### 2. Multi-Agent Academic Project Mentor
-
-Designed an AI-powered academic project assistant that helps students throughout the project development lifecycle, from idea generation to documentation.
-
-**Key Contributions:**
-- Designed a multi-agent workflow for intelligent project assistance.
-- Integrated LLMs and RAG for research-based information retrieval.
-- Developed research gap analysis and project idea generation workflows.
-- Generated structured project plans and technical recommendations.
-- Incorporated student requirements such as domain, team size, budget, and project duration.
-
-**Tech Stack:** Python, FastAPI, React, LLMs, RAG, PostgreSQL, Multi-Agent AI.
-
----
-
-### 3. Pothole Hunter — AI-Driven Smart Road Condition Monitoring
-
-Developed a mobile-based road condition monitoring application to identify and report road defects through location-aware reporting.
-
-**Key Contributions:**
-- Developed 15+ reusable React Native components.
-- Implemented GPS-based location tracking and clustering for pothole reporting.
-- Built offline data synchronization to maintain report availability during network interruptions.
-- Collaborated with a six-member development team using Git-based version control.
-
-**Tech Stack:** React Native, React, Node.js, MySQL, GPS, Git.
 
 
 ## 💡 Areas of Interest
