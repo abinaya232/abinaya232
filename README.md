@@ -1,7 +1,7 @@
 <div align="center">
 
 
-<img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+Tamil&size=28&duration=2500&pause=1000&color=FFFFFF&background=000000&center=true&vCenter=true&width=650&height=70&lines=%E0%AE%8E%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BE+%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B4%E0%AF%81%E0%AE%AE%E0%AF%8D+%E0%AE%87%E0%AE%B1%E0%AF%88%E0%AE%B5%E0%AE%A9%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%87;%E0%AE%8E%E0%AE%B2%E0%AF%8D%E0%AE%B2%E0%AE%BE+%E0%AE%AA%E0%AF%81%E0%AE%95%E0%AE%B4%E0%AF%81%E0%AE%AE%E0%AF%8D+%E0%AE%87%E0%AE%B1%E0%AF%88%E0%AE%B5%E0%AE%A9%E0%AF%81%E0%AE%95%E0%AF%8D%E0%AE%95%E0%AF%87" alt="எல்லா புகழும் இறைவனுக்கே" />
+<h2>எல்லா புகழும் இறைவனுக்கே</h2>
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Abinaya" alt="Typing SVG" />
 </h1>
