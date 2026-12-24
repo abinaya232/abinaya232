@@ -73,6 +73,7 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 
 ---
 
+
 ## 🚀 Featured Projects
 
 <table>
@@ -80,67 +81,53 @@ I am a Pre-Final Year Computer Science and Engineering student passionate about 
 <td width="50%">
 
 ### VDesign AI
-
-AI-powered conversational interior design application.
-
-**Focus:**
-- Backend APIs
-- AI-powered chat
-- RAG
-- PostgreSQL
-- Image generation
-
-</td>
-
-<td width="50%">
-
-### MPLADS RiskGraph AI
-
-Project risk and anomaly analysis system.
+AI-powered conversational interior design platform that transforms user requirements into structured design solutions.
 
 **Focus:**
-- Machine Learning
-- Graph analysis
-- Anomaly detection
-- Risk intelligence
-- PostgreSQL
+- Backend API development using FastAPI
+- LLM-powered conversational AI
+- RAG with LangChain and ChromaDB
+- JWT authentication and session management
+- PostgreSQL and persistent chat history
+
+**Tech:** Python, FastAPI, PostgreSQL, OpenAI, LangChain, ChromaDB
 
 </td>
-</tr>
-
-<tr>
 <td width="50%">
 
 ### Multi-Agent Academic Project Mentor
-
-AI-powered academic project assistant.
+AI-powered academic project assistant supporting students throughout the project development lifecycle.
 
 **Focus:**
-- Multi-agent workflow
-- LLMs
-- RAG
-- Project planning
-- Documentation generation
+- Multi-agent orchestration
+- LLM and RAG integration
+- Research gap analysis
+- Intelligent idea generation
+- Project planning and documentation
+
+**Tech:** Python, FastAPI, React, LLMs, RAG, PostgreSQL
 
 </td>
+</tr>
+<tr>
+<td colspan="2">
 
-<td width="50%">
-
-### Job Tracker
-
-Application for managing and tracking job applications.
+### Pothole Hunter — AI-Driven Smart Road Condition Monitoring
+Mobile-based road condition monitoring application for identifying and reporting road defects.
 
 **Focus:**
-- Backend development
-- REST APIs
-- Database management
-- Application tracking
+- 15+ reusable React Native components
+- GPS-based location tracking
+- Pothole reporting and location clustering
+- Offline data synchronization
+- Collaborative development with a six-member team
+
+**Tech:** React Native, React, Node.js, MySQL, GPS, Git
 
 </td>
 </tr>
 </table>
 
----
 
 ## 💡 Areas of Interest
 
